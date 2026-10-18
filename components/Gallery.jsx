@@ -19,18 +19,18 @@ export default function Gallery() {
       <div className="mx-auto max-w-4xl">
         <SectionTitle kicker="Moments" title="Galeri" />
         <div className="mt-14 grid grid-cols-2 gap-3 md:grid-cols-3">
-          {gallery.map((src, i) => (
-            <Reveal key={src} delay={(i % 3) * 0.1}>
+          {gallery.map((foto, i) => (
+            <Reveal key={foto.src} delay={(i % 3) * 0.1}>
               <button
                 type="button"
                 onClick={() => setActive(i)}
                 className="group block w-full overflow-hidden rounded-lg shadow-sm"
-                aria-label={`Perbesar foto ${i + 1}`}
+                aria-label={`Perbesar foto: ${foto.alt}`}
               >
                 <span className="relative block h-44 w-full md:h-60">
                   <Image
-                    src={src}
-                    alt={`Galeri ${i + 1}`}
+                    src={foto.src}
+                    alt={foto.alt}
                     fill
                     sizes="(max-width: 768px) 50vw, 290px"
                     className="object-cover transition duration-500 group-hover:scale-110"
@@ -70,7 +70,7 @@ export default function Gallery() {
               exit={{ scale: 0.9 }}
               onClick={(e) => e.stopPropagation()}
             >
-              <Image src={gallery[active]} alt={`Galeri ${active + 1}`} fill sizes="(max-width: 768px) 100vw, 672px" className="rounded-lg object-contain" />
+              <Image src={gallery[active].src} alt={gallery[active].alt} fill sizes="(max-width: 768px) 100vw, 672px" className="rounded-lg object-contain" />
             </motion.div>
           </motion.div>
         )}

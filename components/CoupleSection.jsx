@@ -8,7 +8,7 @@ function Profile({ person, delay }) {
   return (
     <Reveal delay={delay} className="text-center">
       <div className="relative mx-auto h-56 w-44 overflow-hidden rounded-t-full border-4 border-blush shadow-lg">
-        <Image src={person.photo} alt={person.fullName} fill sizes="176px" className="object-cover" />
+        <Image src={person.photo} alt={person.photoAlt || person.fullName} fill sizes="176px" className="object-cover" />
       </div>
       <h3 className="mt-5 font-display text-3xl font-medium text-ink">{person.fullName}</h3>
       <p className="mt-2 text-sm text-muted">{person.as}</p>
