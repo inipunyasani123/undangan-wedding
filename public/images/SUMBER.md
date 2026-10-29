@@ -1,9 +1,11 @@
 # Sumber gambar
 
-| Berkas | Isi | Pembuat | Lisensi |
-|---|---|---|---|
-| `hero-latar.webp` | Interior pendapa senja: gebyok ukir, kembar mayang, tirai ronce melati | Dibuat untuk demo ini (SVG bergaya lukisan gouache digambar lewat kode, diekspor ke WebP) | Milik proyek |
-| `mempelai-pria.webp`, `mempelai-wanita.webp` | Potret ilustrasi Raka (beskap, blangkon) dan Sinta (kebaya, sanggul melati) | Dibuat untuk demo ini (cara yang sama) | Milik proyek |
-| `prewedding-1.webp` … `prewedding-6.webp` | Ilustrasi galeri: payung lukis, cincin di atas batik, lorong Kotagede, pelaminan, beringin, melati | Dibuat untuk demo ini (cara yang sama) | Milik proyek |
+| Berkas | Isi | Pembuat | Lisensi | Sumber |
+|---|---|---|---|---|
+| `hero-latar.webp` | Pendapa joglo beratap genteng dengan tiang putih berumbai ukir (Pendopo Keraton Sumenep). Dipangkas 16:10. | Arsha Fathan | CC0 | https://commons.wikimedia.org/wiki/File:Pendopo_Keraton_Sumenep_03.jpg |
+| `prewedding-2.webp` | Sepasang cincin kawin di atas papan kayu. Dipangkas 3:4. | StockSnap (judul "Wedding Rings", ID G1TSJYDKVM) | CC0 | https://stocksnap.io/photo/G1TSJYDKVM |
+| `prewedding-6.webp` | Untaian bunga melati dan mawar di pasar bunga. Dipangkas 3:4. | Fotografer WordPress Photo Directory (tanpa nama tampil) | CC0 | https://pd.w.org/2024/07/479669baa992a80b1.37521457-1152x2048.jpg |
+| `mempelai-pria.webp`, `mempelai-wanita.webp` | Potret ilustrasi Raka (beskap, blangkon) dan Sinta (kebaya, sanggul melati) | Dibuat untuk demo ini (SVG bergaya lukisan gouache, diekspor ke WebP) | Milik proyek | - |
+| `prewedding-1.webp`, `prewedding-3.webp`, `prewedding-4.webp`, `prewedding-5.webp` | Ilustrasi galeri bertokoh: payung lukis, lorong Kotagede, pelaminan, beringin | Dibuat untuk demo ini (cara yang sama) | Milik proyek | - |
 
-Tidak ada foto pihak ketiga di proyek ini. Tokoh dan tempatnya fiktif.
+Tokoh dan tempat acara (Pendapa Wening Asri) fiktif; foto pendapa hanya pendekatan visual. Tidak ada foto orang sungguhan.
