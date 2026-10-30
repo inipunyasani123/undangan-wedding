@@ -11,3 +11,6 @@
 Tokoh dan tempat acara (Pendapa Wening Asri) fiktif; foto pendapa hanya pendekatan visual. Tidak ada foto orang sungguhan.
 
 30 Okt 2026: wajah pada semua ilustrasi tokoh di proyek ini dihapus (wajah polos tanpa mata, hidung, mulut) agar seragam; pose, warna, dan komposisi tetap. Varian WebP dibuat ulang lewat scripts/static-images.mjs.
+
+## 30 Okt 2026 (malam): wajah ilustrasi dirapikan
+Ilustrasi tokoh yang sebelumnya ditambal kasar diganti hasil penyuntingan **gambar AI (Gemini, langganan pemilik)** dari ilustrasi asli proyek ini: hanya mata, alis, hidung, mulut, dan rona pipi yang dihapus; pose, pakaian, warna, dan latar tetap. Berkas: mempelai-pria, mempelai-wanita, prewedding-1, prewedding-4.
