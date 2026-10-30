@@ -9,3 +9,5 @@
 | `prewedding-1.webp`, `prewedding-3.webp`, `prewedding-4.webp`, `prewedding-5.webp` | Ilustrasi galeri bertokoh: payung lukis, lorong Kotagede, pelaminan, beringin | Dibuat untuk demo ini (cara yang sama) | Milik proyek | - |
 
 Tokoh dan tempat acara (Pendapa Wening Asri) fiktif; foto pendapa hanya pendekatan visual. Tidak ada foto orang sungguhan.
+
+30 Okt 2026: wajah pada semua ilustrasi tokoh di proyek ini dihapus (wajah polos tanpa mata, hidung, mulut) agar seragam; pose, warna, dan komposisi tetap. Varian WebP dibuat ulang lewat scripts/static-images.mjs.
